@@ -11,6 +11,10 @@ Game client and launcher for **Prime Tanki**, configured for the **Test server**
 - `ui/` — launcher UI (HTML/CSS/JS)
 - `launcher.json`, `game/socketTest.cfg` — server/launcher configuration
 
+## Download note
+> **`PrimeTankiLauncher.exe` is stored with [Git LFS](https://git-lfs.com).**
+> Install Git LFS first, then `git clone` the repo -- otherwise (including GitHub's "Download ZIP") you'll get a tiny placeholder file instead of the real launcher and it won't run.
+
 ## Run
 Launch `PrimeTankiLauncher.exe`, or run `game/Prime Tanki.exe` directly.
 The client connects to the Test server defined in `game/socketTest.cfg`.
