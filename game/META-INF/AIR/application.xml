@@ -1,0 +1,27 @@
+<application xmlns="http://ns.adobe.com/air/application/51.0">
+  <id>PrimeTanki</id>
+  <filename>Prime Tanki</filename>
+  <name>Prime Tanki</name>
+  <architecture>64</architecture>
+  <versionNumber>1.0</versionNumber>
+  <initialWindow>
+    <content>battles.swf</content>
+    <visible>true</visible>
+    <depthAndStencil>true</depthAndStencil>
+    <renderMode>direct</renderMode>
+    <maximizable>true</maximizable>
+    <width>1024</width>
+    <height>768</height>
+    <minSize>1024 768</minSize>
+    <title />
+    <systemChrome>standard</systemChrome>
+  </initialWindow>
+  <supportedProfiles>desktop extendedDesktop</supportedProfiles>
+  <android>
+    <manifestAdditions>&lt;manifest android:installLocation=&quot;auto&quot; xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot; /&gt;</manifestAdditions>
+  </android>
+  <description>Prime Tanki</description>
+  <copyright />
+  <versionLabel>bag</versionLabel>
+  <installFolder>PrimeTanki</installFolder>
+</application>

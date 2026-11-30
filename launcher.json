@@ -1,0 +1,11 @@
+{
+  "newsUrl": "https://playprimetanki.com/news.json",
+  "manifestUrl": "http://game.playprimetanki.com/launcher/manifest.json",
+  "resourceBaseUrl": "http://game.playprimetanki.com/launcher/files/",
+  "gameDir": "game",
+  "gameExe": "Prime Tanki.exe",
+  "serverHost": "game.playprimetanki.com",
+  "serverPort": 12346,
+  "serverLabel": "Test server",
+  "resourceUrl": "http://game.playprimetanki.com/"
+}
